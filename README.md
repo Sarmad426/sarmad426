@@ -1,18 +1,16 @@
 # Sarmad Rafique
 
-👋 Hi, I’m Sarmad Rafique — a full-stack engineer and founder of AISoftDevs, where we help businesses automate and scale with AI-powered software.
+Full-Stack SaaS Engineer | Helping Founders Turn MVPs into Revenue-Ready SaaS Products
 
-I specialize in building intelligent systems — from custom AI agents and SaaS platforms to modern web and mobile applications. With a strong focus on AI, cloud-native architecture, and developer-first design, I turn ideas into smart, scalable products.
+Hi — I’m Sarmad Rafique. I build AI-driven SaaS and automation that turns MVPs into production-ready, revenue-generating products. I focus on cloud-native, developer-first solutions and practical AI integrations that accelerate growth.
 
-💼 At AISoftDevs, I lead end-to-end development, from system design and architecture to shipping production-ready code. Whether it's automating workflows with AI or launching a full-stack product from scratch, I thrive on building solutions that drive real impact.
-
-🧠 I'm deeply interested in:
+**I’m passionate about:**
 
 - AI agents & Generative AI
 - Custom SaaS development
 - Developer tools & automation
 
-🎯 My goal? To empower businesses with technology that works — and to share what I learn along the way.
+Let’s connect if you’re building something ambitious or need help shipping smarter software.
 
 ## 🛠️ Languages & Tools
 
@@ -54,17 +52,6 @@ src='https://github.com/vercel/vercel/blob/main/packages/frameworks/logos/next-d
 </a>
 
 </div>
-
-## 📈 GitHub Stats
-
-![Sarmad's GitHub stats](https://github-readme-stats.vercel.app/api?username=sarmad426&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sarmad426&layout=compact&theme=radical)
-
-<!-- 
-
-## Github Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sarmad426&theme=radical) -->
 
 ## Social Links
 

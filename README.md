@@ -1,59 +1,85 @@
 # Sarmad Rafique
 
-Full-Stack SaaS Engineer | Helping Founders Turn MVPs into Revenue-Ready SaaS Products
+### Software Engineer | Cybersecurity | Agentic AI Security
 
-Hi — I’m Sarmad Rafique. I build AI-driven SaaS and automation that turns MVPs into production-ready, revenue-generating products. I focus on cloud-native, developer-first solutions and practical AI integrations that accelerate growth.
+I’m a Software Engineer focused on **Cybersecurity and Agentic AI Security**, with 4+ years of experience building production web applications, APIs, SaaS platforms, and AI-powered systems.
 
-**I’m passionate about:**
+My work sits at the intersection of **software engineering and security** — building secure applications, developing security tooling, analyzing attack surfaces, and exploring how autonomous AI systems can be attacked and defended.
 
-- AI agents & Generative AI
-- Custom SaaS development
-- Developer tools & automation
+### 🔐 Security Focus
 
-Let’s connect if you’re building something ambitious or need help shipping smarter software.
+- Application & API Security
+- Vulnerability Assessment & Security Scanning
+- Threat Modeling & Security Analysis
+- Secure Code Review
+- Cloud & CI/CD Security
+- Network, DNS & TLS Security
+- OSINT & Attack Surface Discovery
+- AI & Agentic AI Security
+- Security Automation
 
-## 🛠️ Languages & Tools
+### 🤖 AI Security
 
-<div style='display:flex; gap:5px;flex-wrap:wrap;align-items: center;justify-content:start'>
+I’m particularly interested in the security of **LLMs, AI agents, tool-using systems, and autonomous AI infrastructure**.
 
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" />
-</a>
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="FastAPI" />
-</a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" />
-</a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" />
-</a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" />
-</a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" />
-</a>
+Currently exploring:
 
-<a href='https://nextjs.org/'>
-<img
-src='https://github.com/vercel/vercel/blob/main/packages/frameworks/logos/next-dark.svg?raw=true#gh-dark-mode-only'
- alt='Next js'
- width='36'
- height='36'
-/>
-</a>
+- OWASP LLM Top 10
+- OWASP Agentic Top 10
+- OWASP MCP Top 10
+- MITRE ATLAS
+- Prompt Injection & Agent Attacks
+- AI Agent Permissions & Tool Security
+- AI Supply Chain Security
+- Secure AI Infrastructure
 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" />
-</a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
-</a>
+### 🛠️ Tech Stack
 
-</div>
+**Security & Backend**
 
-## Social Links
+`Python` · `FastAPI` · `Linux` · `Docker` · `Git`
 
-[![LinkedInnextdotjs.svg](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sarmad426/)
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/SarmadRafique2)
+**Web & APIs**
+
+`TypeScript` · `Next.js` · `React` · `PostgreSQL` · `REST APIs`
+
+**AI**
+
+`Generative AI` · `AI Agents` · `Agentic AI` · `AI Automation`
+
+### 🚀 Security Projects
+
+#### Cyntra — Cybersecurity Scanning Platform
+
+A web-based cybersecurity platform for automated security assessment, vulnerability discovery, and actionable security reporting.
+
+Built with **Python and FastAPI**, with a security-focused scanning and analysis workflow.
+
+#### Velentra — AI Buying Intent Tracker
+
+An AI-powered platform that analyzes public Reddit conversations to identify **buying intent and brand mentions**, supported by a data collection and processing pipeline.
+
+### 💻 Engineering Background
+
+Before specializing in security, I built and shipped production systems across:
+
+- Full-Stack SaaS Applications
+- REST APIs & Backend Systems
+- AI-Powered Automation
+- Cloud-Based Applications
+- Developer Tools
+- API Integrations
+
+This engineering background gives me a practical perspective on security: **understanding how systems are actually built makes it easier to understand how they can fail, be exploited, and be secured.**
+
+### 🎯 Mission
+
+Build **secure and trustworthy software and AI systems** — especially autonomous systems that can reason, access tools, interact with external environments, and make decisions.
+
+I’m particularly interested in **Cybersecurity, AI Security, Agentic AI, Application Security, Cloud Security, and secure AI infrastructure**.
+
+### 🤝 Connect
+
+If you're working on **Cybersecurity, AI Security, Agentic AI, Application Security, or secure AI infrastructure**, let's connect.
+
+[LinkedIn](https://www.linkedin.com/in/sarmad426/) · [X](https://x.com/SarmadRafique2) · [Portfolio](https://sarmad-portfolio.vercel.app)

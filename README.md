@@ -16,7 +16,7 @@ Building production software and specializing in the security of autonomous, too
 
 ### About Me
 
-I'm a software engineer with 4 years of experience in full-stack and backend development. My focus now is where **security engineering** meets **AI systems**, especially **agentic AI**.
+I'm a software engineer with 4 years of experience in full-stack development and AI engineering. My focus now is where **security engineering** meets **AI systems**, especially **agentic AI**.
 
 Building applications and APIs shapes how I think about the ways they fail, get attacked and get secured. I bring that engineering-first approach to AI security.
 

@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Sarmad Malik 👋</h1>
 <h3 align="center">Software Engineer · Cybersecurity · Agentic AI Security</h3>
 
@@ -7,8 +8,7 @@ Building production software and specializing in the security of autonomous, too
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sarmad426/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
-<a href="https://x.com/SarmadRafique2"><img alt="X" src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white"></a>
-<a href="https://sarmad-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=flat&logo=vercel&logoColor=white"></a>
+<a href="https://x.com/imSarmadMalik"><img alt="X" src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white"></a>
 <a href="mailto:sarmadrafique040@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
@@ -16,7 +16,7 @@ Building production software and specializing in the security of autonomous, too
 
 ### About Me
 
-I'm a software engineer with 3 years of experience in full-stack and backend development. My focus now is where **security engineering** meets **AI systems**, especially **agentic AI**.
+I'm a software engineer with 4 years of experience in full-stack and backend development. My focus now is where **security engineering** meets **AI systems**, especially **agentic AI**.
 
 Building applications and APIs shapes how I think about the ways they fail, get attacked and get secured. I bring that engineering-first approach to AI security.
 
@@ -64,8 +64,8 @@ As AI systems gain autonomy and tools, the hard problems shift toward trust boun
 `Software Engineering` → `Networking` → `Cybersecurity` → `Security Engineering` → `AI Security` → `Agentic AI Security`
 
 - Google Cybersecurity Professional Certificate (in progress)
-- Cisco Networking Basics
-- CS50 Introduction to Cybersecurity
+- Cisco Networking Certification
+- CS50 Introduction to Cybersecurity (From University of Harvard)
 
 ---
 
